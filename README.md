@@ -17,7 +17,8 @@
 
 ## 下载
 
-- [超级课程表去广告-Zygisk-v1.0.0-arm64-Android16.zip](./超级课程表去广告-Zygisk-v1.0.0-arm64-Android16.zip)
+- 仓库内文件：[超级课程表去广告-Zygisk-v1.0.0-arm64-Android16.zip](./超级课程表去广告-Zygisk-v1.0.0-arm64-Android16.zip)
+- Release 附件：[SuperCourseTable-AdBlock-Zygisk-v1.0.0-arm64-Android16.zip](https://github.com/2334369939-pixel/lei/releases/download/v1.0.0-zygisk.3/SuperCourseTable-AdBlock-Zygisk-v1.0.0-arm64-Android16.zip)
 
 SHA-256：
 
